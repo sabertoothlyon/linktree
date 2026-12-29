@@ -123,15 +123,20 @@
       <div class="link-label">EMAIL <span class="link-arrow">→</span></div>
       <div class="link-desc">alyondesigner@gmail.com — best way to reach me</div>
     </a>
-    <a class="link-item amber" href="https://sabertoothlyon.github.io/valley_weather/" target="_blank" rel="noopener">
+    <a class="link-item amber" href="https://sabertoothlyon.github.io/PilinaKualoa/" target="_blank" rel="noopener">
       <div class="link-meta">// FEATURED PROJECT</div>
-      <div class="link-label">WEATHER UPDATE <span class="link-arrow">→</span></div>
-      <div class="link-desc">Live Valley Weather at Kualoa Ranch</div>
+      <div class="link-label">PILINA KUALOA <span class="link-arrow">→</span></div>
+      <div class="link-desc">Pirate-chart ocean map — tap anywhere for the way to Kualoa Ranch</div>
     </a>
-    <a class="link-item amber" href="https://sabertoothlyon.github.io/kualoa_field_guide/" target="_blank" rel="noopener">
+    <a class="link-item amber" href="https://sabertoothlyon.github.io/velvet-rail-pool/" target="_blank" rel="noopener">
       <div class="link-meta">// FEATURED PROJECT</div>
-      <div class="link-label">KUALOA FIELD GUIDE <span class="link-arrow">→</span></div>
-      <div class="link-desc">Links to film clips</div>
+      <div class="link-label">VELVET RAIL <span class="link-arrow">→</span></div>
+      <div class="link-desc">After-dark mobile pool — 8-ball, 9-ball, multiplayer</div>
+    </a>
+    <a class="link-item amber" href="https://sabertoothlyon.github.io/siov/" target="_blank" rel="noopener">
+      <div class="link-meta">// FEATURED PROJECT</div>
+      <div class="link-label">VESSEL WEATHER <span class="link-arrow">→</span></div>
+      <div class="link-desc">Kāneʻohe Bay tides and wind for Secret Island sailings</div>
     </a>
     <a class="link-item amber" href="https://books.apple.com/ca/book/i-know-a-dinosaur/id769744915" target="_blank" rel="noopener">
       <div class="link-meta">// FEATURED PROJECT</div>
@@ -140,7 +145,6 @@
     </a>
   </div>
 
-  <div id="project-sections"></div>
 
   <div class="footer">
     <div>NEDRY_LAND_OS // ALL RIGHTS RESERVED</div>
@@ -149,72 +153,6 @@
 </div>
 <div class="nedry-msg" id="nedry-msg">AH AH AH — YOU DIDN'T SAY THE MAGIC WORD</div>
 <script>
-  // Project links. To add one: add a line to a group.
-  // [repo folder, label, description, amber?]
-  const base = "https://sabertoothlyon.github.io/";
-  const sections = [
-    ["// KUALOA & HAWAIʻI", "PROJECT", [
-      ["pilinawalk","PILINA WALK","A free, self-guided walk at Kualoa Ranch about pilina, the relationships that connect the Polynesian islands through voyaging, language, food, and shared practices.",true],
-      ["pilina","PILINA","The companion piece to the Pilina Walk."],
-      ["konane","KŌNANE","A Hawaiian strategy game of jumping and capturing, playable in the browser."],
-      ["paddock11","PADDOCK 11","A Jurassic World themed containment terminal for tour iPads."]
-    ]],
-    ["// GAMES", "GAME", [
-      ["hnefatafl","HNEFATAFL","The Viking board game of a besieged king and his defenders."],
-      ["orlog","ORLOG","A dice and favor game of Norse warriors."],
-      ["papergames","PAPER GAMES","Classic pencil-and-paper games, ready to play on screen."],
-      ["worm","WORM","A snake-style arcade game."],
-      ["cinder","CINDER","A browser game from the same workshop."],
-      ["jumanji","JUMANJI","A board game that comes to life."],
-      ["choreheist","CHORE HEIST","A household chore game with a heist twist."],
-      ["parkbreach","PARK BREACH","A park containment breakout game."],
-      ["bygp","BYGP","A small browser game."],
-      ["aquarium","AQUARIUM","A tank to watch and tend."]
-    ]],
-    ["// TOOLS & CURIOSITIES", "EXPERIMENT", [
-      ["compass","THE COMPASS","Points to what its holder desires most instead of magnetic north. The needle goes erratic if the holder is conflicted or dishonest with themselves."],
-      ["notnorth","NOT NORTH","A variation on the compass that points to the holder's deepest desire."],
-      ["Magic8","MAGIC 8 BALL","Ask a question, shake, and get an answer."],
-      ["oracle","ORACLE","Ask the oracle and see what it says."],
-      ["moviematch","MOVIE MATCH","Helps a group settle on a movie to watch."],
-      ["equineheatindex","EQUINE HEAT INDEX","A simple calculator for the equine heat index."],
-      ["horseboard","HORSE BOARD","A board for keeping track of the horses."],
-      ["LyonFamilyClock","LYON FAMILY CLOCK","A clock built for the family."],
-      ["personality_train","PERSONALITY TRAIN","A personality quiz built around trains."]
-    ]],
-    ["// ARCHIVE — ALASKA RAILROAD", "ARCHIVE", [
-      ["NOAA_ARRC_WeatherUpdate","ARRC WEATHER UPDATE","NOAA weather updates built for Alaska Railroad operations."],
-      ["arrc_worstcase","ARRC WORST CASE","Worst-case scenario tool for ARRC planning."],
-      ["worstcase_ptepp","WORST CASE PTEPP","Worst-case planning for the PTEPP."],
-      ["arrc_commentary","ARRC COMMENTARY","Commentary and guest narration support."],
-      ["360test","360 TEST","A 360 view test."]
-    ]]
-  ];
-  const host = document.getElementById('project-sections');
-  let n = 0;
-  for (const [title, kind, items] of sections) {
-    const h = document.createElement('div');
-    h.className = 'section-header';
-    h.textContent = title;
-    const wrap = document.createElement('div');
-    wrap.className = 'links';
-    for (const [slug, label, desc, amber] of items) {
-      const a = document.createElement('a');
-      a.className = 'link-item' + (amber ? ' amber' : '');
-      a.href = base + slug + '/';
-      a.target = '_blank';
-      a.rel = 'noopener';
-      a.style.animationDelay = Math.min(1.5 + n * 0.04, 3) + 's';
-      n++;
-      a.innerHTML = '<div class="link-meta"></div><div class="link-label"><span></span><span class="link-arrow">→</span></div><div class="link-desc"></div>';
-      a.querySelector('.link-meta').textContent = '// ' + (amber ? 'NEW — ' : '') + kind;
-      a.querySelector('.link-label span').textContent = label;
-      a.querySelector('.link-desc').textContent = desc;
-      wrap.appendChild(a);
-    }
-    host.append(h, wrap);
-  }
-
   function updateClock() {
     const now = new Date();
     const p = v => String(v).padStart(2,'0');
